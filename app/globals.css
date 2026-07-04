@@ -128,3 +128,11 @@
     @apply font-sans;
   }
 }
+
+@layer utilities {
+  /* Hide native password reveal icon in Edge and IE */
+  .hide-password-toggle::-ms-reveal,
+  .hide-password-toggle::-ms-clear {
+    display: none;
+  }
+}
